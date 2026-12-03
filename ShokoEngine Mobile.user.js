@@ -12,7 +12,8 @@
 const SK_START =
   "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 
-// אותיות גדולות = לבן. שורה 0 = דרגה 8let SK_NOISE = 6; // 0 = דטרמיניסטי, 6 = גיוון קל, 15 = הרבה גיוון (כמו באפליקציה)
+// אותיות גדולות = לבן. שורה 0 = דרגה 8
+let SK_NOISE = 6; // 0 = דטרמיניסטי, 6 = גיוון קל, 15 = הרבה גיוון (כמו באפליקציה)
 function skIsWhite(p) {
   return p !== ' ' && p === p.toUpperCase();
 }
